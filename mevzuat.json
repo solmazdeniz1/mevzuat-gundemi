@@ -1,0 +1,177 @@
+{
+  "surum": 2,
+  "kayitlar": [
+    {
+      "id": "kvk-74",
+      "tur": "Sirküler",
+      "vergi": "Kurumlar Vergisi",
+      "baslik": "Üçüncü geçici vergi döneminde yeniden değerleme oranı %19,64",
+      "altSatir": "Devreden yatırım haklarında kullanılır",
+      "kurum": "Gelir İdaresi Başkanlığı",
+      "tarih": "2026-10-30",
+      "sayi": "KVK-74 / 2026-4 / Yatırım İndirimi - 60",
+      "yururluk": "",
+      "soru": "",
+      "cevap": "2026 yılının üçüncü geçici vergi döneminde kullanılacak yeniden değerleme oranı %19,64 olarak belirlendi.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Yararlanabilir",
+      "olur": [
+        "Yatırım teşvikinden doğan katkı tutarını sonraki döneme devreden kurumlar",
+        "Eski yatırım indirimi hakkı devreden gelir ve kurumlar vergisi mükellefleri"
+      ],
+      "olmazBaslik": "Bu oran kullanılmaz",
+      "olmaz": [
+        "Yıl sonu işlemleri (2026 yılının tamamı için oran %27,83’tür)"
+      ],
+      "neden": "Kullanılamayan katkı tutarı bu oranla artırılır. Artış yapılmazsa indirim hakkı eksik hesaplanır ve geçici vergi fazla ödenebilir.",
+      "etkiler": [
+        [
+          "Geçici vergi",
+          "Üçüncü dönem beyannamesindeki indirim tutarı değişir."
+        ],
+        [
+          "Devreden haklar",
+          "Yatırıma katkı tutarı ve yatırım indirimi güncellenir."
+        ]
+      ],
+      "dayanak": "VUK mük. m. 298/B; KVK m. 32/A; GVK geçici m. 69",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/435/sirkuler/1150",
+      "ders": {
+        "ad": "Vergi Hukuku",
+        "unite": 10,
+        "uniteAdi": "Kurumlar Vergisi"
+      }
+    },
+    {
+      "id": "gib-39068",
+      "tur": "Özelge",
+      "vergi": "KDV",
+      "baslik": "Okul servisi faturasında KDV %10",
+      "altSatir": "Taşımayı üyeler yapsa da oran değişmez",
+      "kurum": "Çanakkale Defterdarlığı",
+      "tarih": "2026-10-29",
+      "sayi": "E-54211343-130[28-2026-2]-87381",
+      "yururluk": "",
+      "soru": "Kendi aracı olmayan kooperatif, öğrencileri üyelerinin araçlarıyla taşıyor. İlçe Millî Eğitim Müdürlüğüne düzenleyeceği faturada KDV oranı kaç olmalıdır?",
+      "cevap": "%10 olmalıdır. Taşıma, Okul Servis Araçları Hizmet Yönetmeliği kapsamındaysa hizmeti üyelerin vermesi oranı değiştirmez.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "%10 uygulayabilir",
+      "olur": [
+        "Yönetmelik kapsamında öğrenci taşıyan kooperatifler",
+        "Taşımayı fiilen yapan alt yükleniciler (faturada “öğrenci taşıma servis hizmeti” yazması şartıyla)"
+      ],
+      "olmazBaslik": "%10 uygulayamaz",
+      "olmaz": [
+        "Yönetmelik kapsamı dışında taşıma yapanlar"
+      ],
+      "neden": "Genel oran %20’dir. Fazla hesaplanan KDV alıcının maliyetini artırır; eksik hesaplanan KDV satıcıdan cezasıyla istenebilir.",
+      "etkiler": [
+        [
+          "KDV",
+          "Faturada %10 hesaplanır."
+        ],
+        [
+          "Fatura",
+          "Alt yüklenici, hizmetin adını açıkça yazar."
+        ]
+      ],
+      "dayanak": "2007/13033 sayılı Karar, (II) sayılı liste, 15. sıra; 60 No.lu KDV Sirküleri, bölüm 5.3",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/436/ozelge/39068",
+      "ders": {
+        "ad": "Vergi Hukuku",
+        "unite": 11,
+        "uniteAdi": "Katma Değer Vergisi"
+      }
+    },
+    {
+      "id": "gib-39127",
+      "tur": "Özelge",
+      "vergi": "Gelir Vergisi ve KDV",
+      "baslik": "Yurt dışına video kurgusu gelir vergisinden istisna değil",
+      "altSatir": "KDV istisnası şarta bağlı",
+      "kurum": "İstanbul Defterdarlığı",
+      "tarih": "2026-09-17",
+      "sayi": "E-62030549-120[37-2024]-1235968",
+      "yururluk": "",
+      "soru": "Yurt dışındaki firmaların videolarını kurgulayıp internetten geri gönderen kişi, sosyal içerik üreticisi istisnasından yararlanabilir mi?",
+      "cevap": "Hayır. Kurgu ve montaj, istisna maddesinde sayılan hizmetler arasında değildir. Hizmetten yalnızca yurt dışında yararlanılıyorsa KDV’de hizmet ihracı istisnası uygulanabilir.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Şartları sağlarsa istisnadan yararlanabilir",
+      "olur": [
+        "İnternette kendi içeriğini paylaşan sosyal içerik üreticileri",
+        "İnternetten bireysel kurs, eğitim, veri işleme veya ürün tanıtımı hizmeti veren kişiler",
+        "Telefon ve tablet uygulaması geliştiren kişiler"
+      ],
+      "olmazBaslik": "Yararlanamaz",
+      "olmaz": [
+        "Firmaların videolarını kurgulayıp geri gönderenler"
+      ],
+      "neden": "İşin internetten yapılması tek başına yetmez; faaliyetin maddede sayılması gerekir. İstisna yanlış uygulanırsa eksik vergi, ceza ve gecikme faiziyle birlikte istenir.",
+      "etkiler": [
+        [
+          "Gelir vergisi",
+          "Kazanç, istisna dışında kalır."
+        ],
+        [
+          "KDV",
+          "Şart sağlanıyorsa hizmet ihracı istisnası, sağlanmıyorsa genel hükümler uygulanır."
+        ],
+        [
+          "Fatura",
+          "Yurt dışındaki müşteri adına düzenlenir."
+        ]
+      ],
+      "dayanak": "GVK mük. m. 20/B; KDVK m. 11/1-a, 12/2 ve 17/4-a",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/433/ozelge/39127",
+      "ders": {
+        "ad": "Vergi Hukuku",
+        "unite": 9,
+        "uniteAdi": "Gelir Vergisi"
+      }
+    },
+    {
+      "id": "gib-39048",
+      "tur": "Özelge",
+      "vergi": "Kurumlar Vergisi",
+      "baslik": "Müşterinin aracı için ödenen hasar bedeli gider yazılamaz",
+      "altSatir": "Ödemenin hukuki dayanağı yoksa",
+      "kurum": "İstanbul Defterdarlığı",
+      "tarih": "2026-05-06",
+      "sayi": "62030549-120[40-2024]-622449",
+      "yururluk": "",
+      "soru": "Müşterinin aracı, akaryakıt istasyonundaki ızgaraya çarpıp hasar gördü. Şirketin ödediği hasar bedeli gider yazılabilir mi?",
+      "cevap": "Hayır. Ödeme bir sözleşmeye, mahkeme kararına veya kanun hükmüne dayanmadığı için kurum kazancından indirilemez.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Gider yazabilir",
+      "olur": [
+        "İşle ilgili zararı sözleşme, mahkeme kararı veya kanun gereği ödeyenler (suçtan doğan tazminatlar hariç)"
+      ],
+      "olmazBaslik": "Gider yazamaz",
+      "olmaz": [
+        "Müşterinin zararını böyle bir dayanak olmadan ödeyen şirketler"
+      ],
+      "neden": "Sigortadan gelen para gelir yazılırken yapılan ödeme gider sayılmayabilir. Bu durumda şirket, elinde kalmayan para için vergi öder.",
+      "etkiler": [
+        [
+          "Kurumlar vergisi",
+          "Ödeme, kanunen kabul edilmeyen giderdir."
+        ],
+        [
+          "Beyanname",
+          "Tutar kazanca eklenir."
+        ],
+        [
+          "Belge",
+          "Ödemenin dayanağı dosyada saklanır."
+        ]
+      ],
+      "dayanak": "KVK m. 11/1-g; GVK m. 40/1-3",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/435/ozelge/39048",
+      "ders": {
+        "ad": "Vergi Hukuku",
+        "unite": 10,
+        "uniteAdi": "Kurumlar Vergisi"
+      }
+    }
+  ]
+}
