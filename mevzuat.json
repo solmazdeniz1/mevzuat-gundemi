@@ -1,6 +1,45 @@
 {
-  "surum": 2,
+  "surum": 3,
   "kayitlar": [
+    {
+      "id": "vuk-600",
+      "tur": "Tebliğ",
+      "vergi": "Vergi Usul",
+      "baslik": "Yazarkasadan alınan e-Belgede kâğıt çıktı zorunlu",
+      "altSatir": "1 Ocak 2027’de başlıyor",
+      "kurum": "Hazine ve Maliye Bakanlığı",
+      "tarih": "2026-12-16",
+      "sayi": "VUK Genel Tebliği, Sıra No: 600",
+      "yururluk": "2027-01-01",
+      "soru": "",
+      "cevap": "Ödeme, e-Belge düzenleyebilen yeni nesil yazarkasadan alınırsa belgenin kâğıt çıktısı müşteriye verilir. Ödemenin nakit veya kartla yapılması sonucu değiştirmez.",
+      "kimlerBaslik": "Kimleri İlgilendirir?",
+      "olurBaslik": "Kapsamda",
+      "olur": [
+        "e-Belge düzenleyen yeni nesil yazarkasa kullanan işletmeler",
+        "Bu işletmelerin mali müşavirleri"
+      ],
+      "olmazBaslik": "",
+      "olmaz": [],
+      "neden": "Belge elektronik olsa bile müşteriye kâğıt verilecek. Cihaz ayarı ve kâğıt hazırlığı yılbaşından önce tamamlanmalı.",
+      "etkiler": [
+        [
+          "Kasa işlemi",
+          "Çıktı, ödemenin alındığı cihazdan verilir."
+        ],
+        [
+          "Belge düzeni",
+          "435 Sıra No.lu Tebliğ’in yazarkasa fişleri bölümü değişti."
+        ]
+      ],
+      "dayanak": "VUK Genel Tebliği (Sıra No: 435)",
+      "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm",
+      "ders": {
+        "ad": "Vergi Hukuku",
+        "unite": 5,
+        "uniteAdi": "Mükellefin Ödevleri ve Vergi Denetimi"
+      }
+    },
     {
       "id": "kvk-74",
       "tur": "Sirküler",
