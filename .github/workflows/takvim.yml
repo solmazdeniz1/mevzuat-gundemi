@@ -1,0 +1,38 @@
+name: Vergi takvimini güncelle
+
+on:
+  schedule:
+    # Türkiye saatiyle her gün 07.23 ve 19.23
+    - cron: "23 4,16 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - takvim.json
+      - araclar/takvim_guncelle.py
+      - .github/workflows/takvim.yml
+
+permissions:
+  contents: write
+
+concurrency: takvim
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: GİB takvimini oku
+        run: python3 araclar/takvim_guncelle.py
+      - name: Değiştiyse kaydet
+        run: |
+          git add takvim_gib.json
+          if git diff --cached --quiet; then
+            echo "Kaydedilecek değişiklik yok."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Vergi takvimi güncellendi"
+          git pull --rebase
+          git push

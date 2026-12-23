@@ -1,0 +1,6 @@
+{
+  "surum": 1,
+  "adres": "https://gib.gov.tr/api/gibportal/vergiTakvimi/specification/listAll?page=0&size=1000&sortFieldName=stopdate&sortType=ASC",
+  "sorgu": "{\"searchRequestListDTOS\":[],\"globalOperator\":\"AND\"}",
+  "duzeltmeler": []
+}
