@@ -1,5 +1,5 @@
 {
-  "surum": 5,
+  "surum": 6,
   "kayitlar": [
     {
       "id": "asgari-ucret-2027",
@@ -39,6 +39,42 @@
       ],
       "dayanak": "İş Kanunu m. 39; 5510 sayılı Kanun m. 82",
       "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf"
+    },
+    {
+      "id": "tuketici-hakem-2027",
+      "tur": "Duyuru",
+      "vergi": "Tüketici",
+      "baslik": "Tüketici hakem heyeti sınırı 2027’de 237.000 TL",
+      "altSatir": "1 Ocak 2027’de başlıyor",
+      "kurum": "Ticaret Bakanlığı",
+      "tarih": "2026-12-25",
+      "sayi": "Parasal Sınırların Artırılmasına İlişkin Tebliğ; RG 33471",
+      "yururluk": "2027-01-01",
+      "soru": "",
+      "cevap": "2027’de yapılacak başvurularda değeri 237.000 TL’nin altında olan tüketici uyuşmazlıklarına il veya ilçe tüketici hakem heyetleri bakar.",
+      "kimlerBaslik": "Kimleri İlgilendirir?",
+      "olurBaslik": "Kapsamda",
+      "olur": [
+        "Tüketiciye mal veya hizmet satan işletmeler",
+        "2027’de hakem heyetine başvuracak tüketiciler"
+      ],
+      "olmazBaslik": "Hakem heyetinin görevi dışında",
+      "olmaz": [
+        "Değeri 237.000 TL ve üzerinde olan uyuşmazlıklar"
+      ],
+      "neden": "Daha yüksek tutarlı şikâyetler de hakem heyetine gidebilecek. Satış yapan işletme; faturasını, garanti belgesini ve yazışmalarını düzenli saklamalıdır.",
+      "etkiler": [
+        [
+          "Başvuru yeri",
+          "Tüketici, yerleşim yerindeki veya işlemin yapıldığı yerdeki heyete başvurabilir."
+        ],
+        [
+          "Sınırın hesabı",
+          "Tutar, %27,83’lük yeniden değerleme oranıyla artırıldı."
+        ]
+      ],
+      "dayanak": "6502 sayılı Kanun m. 68; Tüketici Hakem Heyetleri Yönetmeliği m. 6",
+      "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-8.htm"
     },
     {
       "id": "cbk-12145",
@@ -202,6 +238,46 @@
       ],
       "dayanak": "6183 sayılı Kanun m. 48",
       "baglanti": "https://gib.gov.tr/mevzuat/kanun/442/teblig/11923"
+    },
+    {
+      "id": "cbk-12059",
+      "tur": "Karar",
+      "vergi": "Konaklama Vergisi",
+      "baslik": "Konaklama vergisi 2027 sonuna kadar %1 uygulanacak",
+      "altSatir": "Kanundaki oran %2",
+      "kurum": "Cumhurbaşkanlığı",
+      "tarih": "2026-11-28",
+      "sayi": "Karar Sayısı: 12059; RG 33444",
+      "yururluk": "2027-01-01",
+      "soru": "",
+      "cevap": "Konaklama vergisinde %1 oranı 31 Aralık 2026’da sona erecekti. Süre 31 Aralık 2027’ye uzatıldı; bu tarih de süreye dâhildir.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "%1 uygular",
+      "olur": [
+        "Otel, motel, tatil köyü, pansiyon ve apart oteller",
+        "Misafirhane, kamping, dağ evi ve yayla evi gibi diğer konaklama tesisleri"
+      ],
+      "olmazBaslik": "%1 uygulanmaz",
+      "olmaz": [
+        "Konaklamayla birlikte satılmayan hizmetler (bu hizmetler konaklama vergisine tabi değildir)"
+      ],
+      "neden": "Oda fiyatları ve acente sözleşmeleri 2027 için %1’e göre hazırlanabilir. Süre uzatılmasaydı oran yılbaşında %2’ye çıkacaktı.",
+      "etkiler": [
+        [
+          "Fatura",
+          "Vergi ayrıca gösterilir ve KDV matrahına eklenmez."
+        ],
+        [
+          "Verginin doğduğu an",
+          "Oran, faturanın kesildiği güne göre değil, hizmetin sunulmasına göre belirlenir."
+        ],
+        [
+          "Beyanname",
+          "Vergi, izleyen ayın 26’sına kadar beyan edilip ödenir."
+        ]
+      ],
+      "dayanak": "6802 sayılı Kanun m. 34; Karar Sayısı: 11263",
+      "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-5.pdf"
     },
     {
       "id": "cbk-12028",
@@ -400,6 +476,50 @@
       }
     },
     {
+      "id": "vuk-596",
+      "tur": "Tebliğ",
+      "vergi": "Vergi Usul",
+      "baslik": "Sıfır araç alanlara da e-Tebligat zorunluluğu geldi",
+      "altSatir": "65 yaşını dolduranlar sistemden çıkabilir",
+      "kurum": "Hazine ve Maliye Bakanlığı",
+      "tarih": "2026-10-11",
+      "sayi": "VUK Genel Tebliği, Sıra No: 596; RG 33397",
+      "yururluk": "2026-10-11",
+      "soru": "",
+      "cevap": "e-Tebligat kuralları yenilendi. Tescile tabi sıfır aracı adına kaydettirecek kişi, tescilden önce sisteme girer. İşe yeni başlayan mükellefin süresi 15 gündür.",
+      "kimlerBaslik": "Kimleri İlgilendirir?",
+      "olurBaslik": "Sisteme girmek zorunda",
+      "olur": [
+        "Kurumlar vergisi mükellefleri",
+        "Kazancı gerçek usulde vergilendirilen tüccar, çiftçi ve serbest meslek sahipleri",
+        "Kollektif şirketler ile adi komandit şirketler",
+        "ÖTV’ye tabi bir taşıtı ilk kez adına tescil ettirecek kişi ve kuruluşlar"
+      ],
+      "olmazBaslik": "Zorunlu değil",
+      "olmaz": [
+        "18 yaşını doldurmamış kişiler",
+        "Engellilik oranı %90 veya daha fazla olanlar (sağlık kurulu raporuyla)",
+        "Araç tescilinde kamu idareleri ve diplomatik temsilcilikler"
+      ],
+      "neden": "Gönderilen yazı okunmasa bile sisteme ulaştığı günü izleyen beşinci günün sonunda tebliğ edilmiş sayılır. Dava ve ödeme süreleri kaçırılabilir.",
+      "etkiler": [
+        [
+          "Eski mükellef",
+          "Sistemde olmayanların süresi 30 Kasım 2026’da doldu."
+        ],
+        [
+          "Mevcut kullanıcı",
+          "1 Temmuz 2026’dan önce sisteme girenler yeniden başvurmaz."
+        ],
+        [
+          "Çıkış",
+          "65 yaşını dolduranlar isterse çıkar; işi bırakanlar beşinci yılın sonundan itibaren başvurabilir."
+        ]
+      ],
+      "dayanak": "VUK m. 107/A ve geçici m. 38",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/434/teblig/11884"
+    },
+    {
       "id": "gib-39127",
       "tur": "Özelge",
       "vergi": "Gelir Vergisi ve KDV",
@@ -446,6 +566,43 @@
       }
     },
     {
+      "id": "vuk-595",
+      "tur": "Tebliğ",
+      "vergi": "Vergi Usul",
+      "baslik": "İlan siteleri ilan verenleri vergi idaresine bildirir",
+      "altSatir": "Sosyal ağlardaki ilanlar da kapsamda",
+      "kurum": "Hazine ve Maliye Bakanlığı",
+      "tarih": "2026-09-05",
+      "sayi": "VUK Genel Tebliği, Sıra No: 595; RG 33361",
+      "yururluk": "2026-09-05",
+      "soru": "",
+      "cevap": "Satış ve kiralama ilanı yayımlayan siteler ile sosyal ağlar; ilan verenin kimlik veya vergi numarasını ve ilan bilgilerini aylık olarak bildirir.",
+      "kimlerBaslik": "Kimleri İlgilendirir?",
+      "olurBaslik": "Kapsamda",
+      "olur": [
+        "Alım, satım veya kiralama ilanı yayımlanmasına imkân veren yer sağlayıcılar",
+        "Aynı imkânı veren sosyal ağ sağlayıcılar",
+        "Bilgileri bildirilen ilan sahipleri (taşıt, konut, eşya ve hizmet ilanları)"
+      ],
+      "olmazBaslik": "Bu bildirimi vermez",
+      "olmaz": [
+        "İlan sahipleri (bildirimi site veya sosyal ağ verir)"
+      ],
+      "neden": "Vergi idaresi, ilanları beyannamelerle karşılaştırabilir. İnternetten sürekli satış yapan veya kira geliri elde edenlerin beyanı ilanlarıyla uyumlu olmalıdır.",
+      "etkiler": [
+        [
+          "Kayıt dışı satış",
+          "Sürekli ilan verip mükellef olmayanlar daha kolay belirlenebilir."
+        ],
+        [
+          "Kira geliri",
+          "Kiralama ilanları da bildirilir."
+        ]
+      ],
+      "dayanak": "VUK m. 149 ve mük. m. 257; VUK Genel Tebliği (Sıra No: 538)",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/434/teblig/11882"
+    },
+    {
       "id": "gib-39052",
       "tur": "Özelge",
       "vergi": "Kurumlar Vergisi ve KDV",
@@ -483,6 +640,168 @@
       ],
       "dayanak": "KVK m. 6/3; TTK m. 376; KDVK m. 1/1, 20 ve 24/c",
       "baglanti": "https://gib.gov.tr/mevzuat/kanun/436/ozelge/39052"
+    },
+    {
+      "id": "varlik-bildirimi-1",
+      "tur": "Tebliğ",
+      "vergi": "Kurumlar ve Gelir Vergisi",
+      "baslik": "Kayıt dışı varlıklar 31 Temmuz 2027’ye kadar bildirilebilir",
+      "altSatir": "Para, altın, döviz ve menkul kıymetler",
+      "kurum": "Hazine ve Maliye Bakanlığı",
+      "tarih": "2026-07-04",
+      "sayi": "Bazı Varlıkların Ekonomiye Kazandırılması Hakkında Genel Tebliğ, Seri No: 1; RG 33300",
+      "yururluk": "2026-07-04",
+      "soru": "",
+      "cevap": "Yurt dışındaki veya Türkiye’de defter dışı kalmış varlıklar bankaya bildirilir. Vergi %5’tir; varlığı en az bir yıl tutma taahhüdünde oran düşer.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Yararlanabilir",
+      "olur": [
+        "Yurt dışında para, altın, döviz veya menkul kıymeti bulunan kişi ve şirketler",
+        "Türkiye’deki varlığı defterinde görünmeyen mükellefler",
+        "Mükellef olmayıp banka dışındaki varlığını hesaba yatıran kişiler"
+      ],
+      "olmazBaslik": "Vergi incelemesine karşı korunmaz",
+      "olmaz": [
+        "İnceleme başladıktan veya takdir komisyonuna sevkten sonra bildirim yapanlar (o inceleme için)",
+        "Yurt dışındaki varlığı iki ay içinde Türkiye’ye getirmeyenler",
+        "Vergiyi süresinde ödemeyen veya taahhüdüne uymayanlar"
+      ],
+      "neden": "Şartlara uyulursa bildirilen tutar için vergi incelemesi ve vergi tarhiyatı yapılmaz. 1 Ocak 2027’den itibaren yapılacak bildirimlerde oranlar yarım puan artar.",
+      "etkiler": [
+        [
+          "Taahhütlü oran",
+          "2026’da bir yıl için %4, beş yıl için %0’dır; 2027’de %4,5 ve %0,5 olur."
+        ],
+        [
+          "Muhasebe",
+          "Bilanço esasında pasifte özel fon açılır; tutar iki yıl işletmeden çekilemez."
+        ],
+        [
+          "Gider",
+          "Ödenen vergi gider yazılamaz, başka vergiden düşülemez."
+        ]
+      ],
+      "dayanak": "KVK geçici m. 19; 7582 sayılı Kanun m. 10",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/660/teblig/11878"
+    },
+    {
+      "id": "kanun-7587-plaka",
+      "tur": "Kanun",
+      "vergi": "Gelir Vergisi ve KDV",
+      "baslik": "Eski ticari plakanın satış kazancı gelir vergisinden istisna",
+      "altSatir": "1 Temmuz 2026’dan önce alınan plakalar",
+      "kurum": "Türkiye Büyük Millet Meclisi",
+      "tarih": "2026-07-01",
+      "sayi": "Kanun No: 7587, m. 6 ve 17; RG 33297",
+      "yururluk": "2026-07-01",
+      "soru": "",
+      "cevap": "Gerçek usulde vergilendirilenlerin 1 Temmuz 2026’dan önce sahip olduğu taksi, dolmuş, minibüs ve servis plakalarının satış kazancı gelir vergisinden istisnadır.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Yararlanabilir",
+      "olur": [
+        "Ticari kazancı gerçek usulde vergilendirilen taksi, dolmuş, minibüs ve umum servis işletmecileri (plakaya 1 Temmuz 2026’dan önce sahip olmaları şartıyla)"
+      ],
+      "olmazBaslik": "Yararlanamaz",
+      "olmaz": [
+        "Plakayı 1 Temmuz 2026’da veya sonrasında alanlar",
+        "Plaka sahibi şirketler (istisna gelir vergisi mükellefleri içindir)"
+      ],
+      "neden": "Plaka bedelleri yüksektir. Plakanın edinme tarihini gösteren belgeler saklanmalıdır; sonradan alınan plakada kazanç vergiye tabi olabilir.",
+      "etkiler": [
+        [
+          "Gelir vergisi",
+          "Plaka satışından doğan kazanç vergilendirilmez."
+        ],
+        [
+          "KDV",
+          "Bu kapsamdaki plaka devri KDV’den de istisnadır."
+        ]
+      ],
+      "dayanak": "GVK geçici m. 94; KDVK m. 17/4-a",
+      "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260701-1.htm"
+    },
+    {
+      "id": "kdv-58",
+      "tur": "Tebliğ",
+      "vergi": "KDV",
+      "baslik": "Vakıf üniversitesi hastanelerinde KDV istisnası bitiyor",
+      "altSatir": "1 Ocak 2027’de başlıyor",
+      "kurum": "Hazine ve Maliye Bakanlığı",
+      "tarih": "2026-06-16",
+      "sayi": "KDV Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ, Seri No: 58; RG 33282",
+      "yururluk": "2027-01-01",
+      "soru": "",
+      "cevap": "Vergi muafiyeti tanınan vakıfların kurduğu üniversitelerin işlettiği hastane, klinik ve laboratuvar gibi kuruluşlar 1 Ocak 2027’den itibaren KDV hesaplar.",
+      "kimlerBaslik": "Kimleri İlgilendirir?",
+      "olurBaslik": "KDV hesaplar",
+      "olur": [
+        "Vergi muafiyeti tanınan vakıfların kurduğu üniversitelerce işletilen hastane, klinik, dispanser ve kan bankaları",
+        "Aynı üniversitelerin işlettiği veteriner ve bakteriyoloji laboratuvarları"
+      ],
+      "olmazBaslik": "İstisna sürer",
+      "olmaz": [
+        "Vergi muafiyeti tanınan vakıfların doğrudan kendisinin işlettiği kuruluşlar"
+      ],
+      "neden": "Bu kuruluşların fiyatı, faturası ve yazılımı yılbaşına hazır olmalıdır. Hizmet alan işletmeler ve hastalar da ödeyecekleri tutarda KDV görebilir.",
+      "etkiler": [
+        [
+          "Fatura",
+          "1 Ocak 2027’den itibaren verilen hizmette KDV gösterilir."
+        ],
+        [
+          "Kurumlar vergisi",
+          "Vakıf üniversitesi hastanelerinin muafiyeti de 1 Ocak 2027’de kalkar."
+        ],
+        [
+          "Kamulaştırma",
+          "Aynı Tebliğ’e göre taşınmazın kamulaştırmayı yapan kamu kurumuna devri 1 Haziran 2026’dan beri KDV’den istisnadır."
+        ]
+      ],
+      "dayanak": "KDVK m. 17/2-a ve 17/4-ğ; 7577 sayılı Kanun",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/436/teblig/11873"
+    },
+    {
+      "id": "kanun-7582-uretim",
+      "tur": "Kanun",
+      "vergi": "Kurumlar Vergisi",
+      "baslik": "Üretim kazancında kurumlar vergisi %12,5’e iniyor",
+      "altSatir": "2027 kazançlarından itibaren",
+      "kurum": "Türkiye Büyük Millet Meclisi",
+      "tarih": "2026-06-04",
+      "sayi": "Kanun No: 7582, m. 8; RG 33270",
+      "yururluk": "2027-01-01",
+      "soru": "",
+      "cevap": "Sanayi sicil belgesi olan ve fiilen üretim yapan şirketler ile zirai üretim yapan şirketlerin üretim kazancına 2027’den itibaren %12,5 kurumlar vergisi uygulanır.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Yararlanabilir",
+      "olur": [
+        "Sanayi sicil belgesi bulunan ve fiilen üretim yapan şirketler",
+        "Çiftçi kayıt, gıda işletmesi kayıt veya işletme onay belgesi bulunan ve fiilen zirai üretim yapan şirketler"
+      ],
+      "olmazBaslik": "%12,5 uygulanmaz",
+      "olmaz": [
+        "Şirketin üretim dışındaki kazançları (alım satım, faiz, kira gibi)",
+        "Üretimi esas olarak fason üreticilere yaptıranların kazancı",
+        "2026 yılında elde edilen kazançlar (1 puanlık indirim sürer)",
+        "Şahıs işletmeleri (gelir vergisi öderler)"
+      ],
+      "neden": "Yalnızca üretim kazancı indirimlidir. Üretim ile diğer işlerin sonucu 2027 başından itibaren ayrı izlenmezse indirim yanlış hesaplanabilir.",
+      "etkiler": [
+        [
+          "Kurumlar vergisi",
+          "Genel oran %25’tir. %12,5 uygulanan kazanç için ayrıca ihracat indirimi uygulanmaz."
+        ],
+        [
+          "Muhasebe",
+          "Üretim ve ticaret sonuçları ayrı hesaplarda izlenmelidir."
+        ],
+        [
+          "Özel hesap dönemi",
+          "Oran, 2027’de başlayan hesap döneminden itibaren uygulanır."
+        ]
+      ],
+      "dayanak": "KVK m. 32/8; Kurumlar Vergisi Genel Tebliği (Seri No: 26)",
+      "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260604-1.htm"
     },
     {
       "id": "gib-39048",
@@ -601,6 +920,41 @@
       ],
       "dayanak": "2007/13033 sayılı Karar, (II) sayılı liste, 24. sıra; KDV Genel Uygulama Tebliği, bölüm III/B-2.4",
       "baglanti": "https://gib.gov.tr/mevzuat/kanun/436/ozelge/39064"
+    },
+    {
+      "id": "gib-39035",
+      "tur": "Özelge",
+      "vergi": "KDV",
+      "baslik": "Basit usuldeyken alınan aracın KDV’si sonradan indirilemez",
+      "altSatir": "Gerçek usule geçmek sonucu değiştirmez",
+      "kurum": "Bursa Defterdarlığı",
+      "tarih": "2026-04-16",
+      "sayi": "45404237-130[26/74]-152712",
+      "yururluk": "",
+      "soru": "Basit usuldeyken 2023’te ticari araç alan servisçi, işini 2025 sonunda bıraktı ve Şubat 2026’da gerçek usulde yeniden başladı. Aracın KDV’sini indirebilir mi?",
+      "cevap": "Hayır. Basit usul döneminde alınan araç için ödenen KDV, sonradan başlayan gerçek usul mükellefiyetinde indirim konusu yapılamaz.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "KDV’yi indirebilir",
+      "olur": [
+        "Gerçek usulde KDV mükellefi olup faaliyetiyle ilgili alımını faturayla belgeleyen ve kanuni defterine kaydedenler"
+      ],
+      "olmazBaslik": "KDV’yi indiremez",
+      "olmaz": [
+        "Basit usuldeyken aldığı aracın KDV’sini, işini bırakıp gerçek usulde yeniden başladıktan sonra indirmek isteyenler"
+      ],
+      "neden": "2026’da birçok esnaf gerçek usule geçti. Önceki dönemde alınan aracın KDV’si indirilirse vergi, ceza ve gecikme faiziyle birlikte istenebilir.",
+      "etkiler": [
+        [
+          "KDV beyannamesi",
+          "Eski alımın KDV’si indirim satırına yazılmaz."
+        ],
+        [
+          "Zamanlama",
+          "Araç alımı planlanıyorsa mükellefiyet türü önceden değerlendirilmelidir."
+        ]
+      ],
+      "dayanak": "KDVK m. 1/1, 29/1-a ve 34/1; KDV Genel Uygulama Tebliği, bölüm III/C",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/436/ozelge/39035"
     },
     {
       "id": "vuk-589",
