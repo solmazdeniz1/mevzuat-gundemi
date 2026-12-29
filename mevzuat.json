@@ -1,5 +1,5 @@
 {
-  "surum": 4,
+  "surum": 5,
   "kayitlar": [
     {
       "id": "asgari-ucret-2027",
@@ -679,6 +679,191 @@
       ],
       "dayanak": "GVK m. 46, 47, 48 ve 51; 10380 ve 10679 sayılı Cumhurbaşkanı Kararları",
       "baglanti": "https://gib.gov.tr/mevzuat/kanun/433/sirkuler/1133"
+    }
+  ],
+  "tutarlar": [
+    {
+      "id": "asgari-ucret",
+      "grup": "Ücret ve SGK",
+      "ad": "Asgari ücret (brüt)",
+      "ne": "2027’de aylık net tutar 36.521,10 TL’dir. Brüt ücret asgari ücretin altında olamaz.",
+      "dayanak": "4857 sayılı Kanun m. 39; RG 25.12.2026/33471",
+      "donemler": [
+        {
+          "deger": "33.030,00 TL",
+          "baslangic": "2026-01-01",
+          "bitis": "2026-12-31",
+          "etiket": "2026"
+        },
+        {
+          "deger": "42.966,00 TL",
+          "baslangic": "2027-01-01",
+          "bitis": "2027-12-31",
+          "etiket": "2027"
+        }
+      ]
+    },
+    {
+      "id": "sgk-tavani",
+      "grup": "Ücret ve SGK",
+      "ad": "SGK tavanı (aylık)",
+      "ne": "Kazancın bu tutarı aşan kısmından SGK primi kesilmez.",
+      "dayanak": "5510 sayılı Kanun m. 82",
+      "donemler": [
+        {
+          "deger": "297.270,00 TL",
+          "baslangic": "2026-01-01",
+          "bitis": "2026-12-31",
+          "etiket": "2026"
+        },
+        {
+          "deger": "386.694,00 TL",
+          "baslangic": "2027-01-01",
+          "bitis": "2027-12-31",
+          "etiket": "2027"
+        }
+      ]
+    },
+    {
+      "id": "kidem-tavani",
+      "grup": "Ücret ve SGK",
+      "ad": "Kıdem tazminatı tavanı",
+      "ne": "Her hizmet yılı için ödenecek kıdem tazminatının üst sınırıdır. Yılda iki kez değişir.",
+      "dayanak": "1475 sayılı Kanun m. 14",
+      "donemler": [
+        {
+          "deger": "64.948,77 TL",
+          "baslangic": "2026-01-01",
+          "bitis": "2026-06-30",
+          "etiket": "2026/1"
+        },
+        {
+          "deger": "73.729,87 TL",
+          "baslangic": "2026-07-01",
+          "bitis": "2026-12-31",
+          "etiket": "2026/2"
+        }
+      ]
+    },
+    {
+      "id": "fatura-siniri",
+      "grup": "Belge ve Gider Sınırları",
+      "ad": "Fatura düzenleme sınırı",
+      "ne": "Vergi mükellefi olmayan alıcıya yapılan satış bu tutarı aşarsa fatura düzenlenir. Tutar aşılmasa da alıcı isterse fatura verilir.",
+      "dayanak": "VUK m. 232; 588 No.lu Tebliğ",
+      "donemler": [
+        {
+          "deger": "9.900 TL",
+          "baslangic": "2025-01-01",
+          "bitis": "2025-12-31",
+          "etiket": "2025"
+        },
+        {
+          "deger": "12.000 TL",
+          "baslangic": "2026-01-01",
+          "bitis": "2026-12-31",
+          "etiket": "2026"
+        }
+      ]
+    },
+    {
+      "id": "dogrudan-gider",
+      "grup": "Belge ve Gider Sınırları",
+      "ad": "Doğrudan gider yazma sınırı",
+      "ne": "Bedeli bu tutarı aşmayan demirbaş, amortisman ayrılmadan gider yazılabilir.",
+      "dayanak": "VUK m. 313; 588 No.lu Tebliğ",
+      "donemler": [
+        {
+          "deger": "9.900 TL",
+          "baslangic": "2025-01-01",
+          "bitis": "2025-12-31",
+          "etiket": "2025"
+        },
+        {
+          "deger": "12.000 TL",
+          "baslangic": "2026-01-01",
+          "bitis": "2026-12-31",
+          "etiket": "2026"
+        }
+      ]
+    },
+    {
+      "id": "supheli-alacak",
+      "grup": "Belge ve Gider Sınırları",
+      "ad": "Şüpheli alacak sınırı",
+      "ne": "Bu tutarı aşmayan alacak, yazıyla birden fazla kez istenip ödenmemişse dava veya icra olmadan karşılık ayrılabilir.",
+      "dayanak": "VUK m. 323; 588 No.lu Tebliğ",
+      "donemler": [
+        {
+          "deger": "20.000 TL",
+          "baslangic": "2025-01-01",
+          "bitis": "2025-12-31",
+          "etiket": "2025"
+        },
+        {
+          "deger": "25.000 TL",
+          "baslangic": "2026-01-01",
+          "bitis": "2026-12-31",
+          "etiket": "2026"
+        }
+      ]
+    },
+    {
+      "id": "yeniden-degerleme",
+      "grup": "Oran ve Faizler",
+      "ad": "Yeniden değerleme oranı",
+      "ne": "Vergi kanunlarındaki birçok tutar ve ceza her yıl bu oranla artırılır.",
+      "dayanak": "VUK mük. m. 298/B; 599 No.lu Tebliğ",
+      "donemler": [
+        {
+          "deger": "%25,49",
+          "baslangic": "2026-01-01",
+          "bitis": "2026-12-31",
+          "aciklama": "2026 tutarlarında kullanıldı"
+        },
+        {
+          "deger": "%27,83",
+          "baslangic": "2027-01-01",
+          "bitis": "2027-12-31",
+          "aciklama": "2027 tutarlarında kullanılır"
+        }
+      ]
+    },
+    {
+      "id": "gecikme-zammi",
+      "grup": "Oran ve Faizler",
+      "ad": "Gecikme zammı (aylık)",
+      "ne": "Vadesinde ödenmeyen vergi ve kamu borçlarına uygulanır. Gecikme faizi ve pişmanlık zammı da bu orana bağlıdır.",
+      "dayanak": "6183 sayılı Kanun m. 51; 12028 sayılı Karar",
+      "donemler": [
+        {
+          "deger": "%3,7",
+          "baslangic": "2025-11-13",
+          "bitis": "2026-11-26"
+        },
+        {
+          "deger": "%3,2",
+          "baslangic": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "tecil-faizi",
+      "grup": "Oran ve Faizler",
+      "ad": "Tecil faizi (yıllık)",
+      "ne": "Taksitlendirilen vergi ve kamu borçlarına uygulanır.",
+      "dayanak": "6183 sayılı Kanun m. 48; Tahsilat Tebliği, C/10",
+      "donemler": [
+        {
+          "deger": "%39",
+          "baslangic": "2025-11-13",
+          "bitis": "2026-11-26"
+        },
+        {
+          "deger": "%29",
+          "baslangic": "2026-11-27"
+        }
+      ]
     }
   ]
 }
