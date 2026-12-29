@@ -1,6 +1,125 @@
 {
-  "surum": 3,
+  "surum": 4,
   "kayitlar": [
+    {
+      "id": "asgari-ucret-2027",
+      "tur": "Duyuru",
+      "vergi": "Ücret ve SGK",
+      "baslik": "2027 asgari ücreti net 36.521,10 TL",
+      "altSatir": "1 Ocak 2027’de başlıyor",
+      "kurum": "Asgari Ücret Tespit Komisyonu",
+      "tarih": "2026-12-25",
+      "sayi": "Karar No: 2026/1; RG 33471",
+      "yururluk": "2027-01-01",
+      "soru": "",
+      "cevap": "2027’de aylık asgari ücret brüt 42.966,00 TL, net 36.521,10 TL olarak uygulanacak. Günlük brüt tutar 1.432,20 TL’dir ve bütün yıl geçerlidir.",
+      "kimlerBaslik": "Kimleri İlgilendirir?",
+      "olurBaslik": "Kapsamda",
+      "olur": [
+        "İşçi çalıştıran bütün işverenler",
+        "Asgari ücretle çalışanlar",
+        "Bordro hazırlayan mali müşavirler ve ön muhasebe çalışanları"
+      ],
+      "olmazBaslik": "",
+      "olmaz": [],
+      "neden": "Brüt ücreti yeni tutarın altında kalan çalışanların ücreti ocak bordrosundan önce yükseltilmelidir. SGK primine esas kazancın alt ve üst sınırı da bu tutarla değişir.",
+      "etkiler": [
+        [
+          "Bordro",
+          "Asgari ücretlinin işçi payı kesintisi 6.444,90 TL olur."
+        ],
+        [
+          "Maliyet",
+          "Teşviksiz işveren maliyeti ayda 53.170,43 TL’dir."
+        ],
+        [
+          "SGK tavanı",
+          "Prime esas kazancın aylık üst sınırı 386.694,00 TL olur."
+        ]
+      ],
+      "dayanak": "İş Kanunu m. 39; 5510 sayılı Kanun m. 82",
+      "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf"
+    },
+    {
+      "id": "cbk-12145",
+      "tur": "Karar",
+      "vergi": "SGK",
+      "baslik": "İmalatçının 5 puanlık SGK indirimi 2027 sonuna uzatıldı",
+      "altSatir": "Diğer sektörlerde indirim 2 puan",
+      "kurum": "Cumhurbaşkanlığı",
+      "tarih": "2026-12-24",
+      "sayi": "Karar Sayısı: 12145; RG 33470",
+      "yururluk": "",
+      "soru": "",
+      "cevap": "İmalat sektöründeki özel sektör işverenlerine uygulanan 5 puanlık prim indirimi 31 Aralık 2027’ye kadar sürecek. Diğer sektörlerde 2 puanlık indirim geçerlidir.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Şartları sağlarsa yararlanabilir",
+      "olur": [
+        "İmalat sektöründe sigortalı çalıştıran özel sektör işverenleri",
+        "Prim belgelerini süresinde veren, primini süresinde ödeyen ve SGK’ya borcu olmayan işverenler",
+        "SGK borcunu taksitlendirmiş ve taksitlendirmesi süren işverenler"
+      ],
+      "olmazBaslik": "Yararlanamaz",
+      "olmaz": [
+        "İmalat dışındaki iş yerleri (şartları sağlarsa 2 puan uygulanır)",
+        "Kamu ihale mevzuatı kapsamındaki alım ve yapım işlerine ait iş yerleri",
+        "Sosyal güvenlik destek primine tabi çalışanlar ve yurt dışında çalışan sigortalılar için bildirim yapanlar"
+      ],
+      "neden": "İndirim 2026 sonunda bitecekti. Uzatma, imalatçının 2027 işçilik maliyetini düşük tutar. Primin veya belgenin gecikmesi indirimi kaybettirir.",
+      "etkiler": [
+        [
+          "Bordro",
+          "İndirim, malullük, yaşlılık ve ölüm sigortası priminin işveren payına uygulanır."
+        ],
+        [
+          "Gider kaydı",
+          "Hazinenin karşıladığı prim gider veya maliyet yazılamaz."
+        ]
+      ],
+      "dayanak": "5510 sayılı Kanun geçici m. 108 ve m. 81/1-ı",
+      "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-17.pdf"
+    },
+    {
+      "id": "gvk-336",
+      "tur": "Tebliğ",
+      "vergi": "Gelir Vergisi",
+      "baslik": "Taksicinin kazancı hasılatının %10’u sayılabilecek",
+      "altSatir": "İsteğe bağlı, en çok üç yıl",
+      "kurum": "Hazine ve Maliye Bakanlığı",
+      "tarih": "2026-12-18",
+      "sayi": "Gelir Vergisi Genel Tebliği, Seri No: 336; RG 33464",
+      "yururluk": "2026-12-18",
+      "soru": "",
+      "cevap": "Hasılatının tamamını taksi mali cihazıyla belgeleyen taksici, isterse gelir vergisini hasılatının %10’u üzerinden hesaplatır. Bu usulde gider, indirim ve istisna uygulanmaz.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Yararlanabilir",
+      "olur": [
+        "Hasılatının tamamını taksi mali cihazıyla belgeleyen ve vergi dairesine yaptığı yazılı başvuru kabul edilen taksi işletmeleri",
+        "Hasılatının tamamını elektronik ücret toplama sistemiyle elde eden şehir içi yolcu taşımacıları"
+      ],
+      "olmazBaslik": "Yararlanamaz",
+      "olmaz": [
+        "Hasılatının bir kısmını bu cihaz veya sistem dışında elde edenler",
+        "Belge düzenine uymadığı için bir yılda iki kez ceza kesilenler (o yıl ve izleyen iki yıl)"
+      ],
+      "neden": "Usul, başvuruyu izleyen yılın başında başlar. 2027’de yararlanmak isteyen taksicinin başvurusunu 2026 bitmeden yapması gerekir.",
+      "etkiler": [
+        [
+          "Gelir vergisi",
+          "Yakıt, bakım gibi giderler ayrıca düşülemez."
+        ],
+        [
+          "KDV",
+          "Yalnızca taşımacılık yapan taksiler için hasılat esaslı KDV oranı 1 Ocak 2027’den itibaren %1,5’tir."
+        ],
+        [
+          "Süre",
+          "İki yıl dolmadan bu usulden çıkılamaz."
+        ]
+      ],
+      "dayanak": "GVK m. 113; KDVK m. 38; Karar Sayısı: 12144",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/433/teblig/11926"
+    },
     {
       "id": "vuk-600",
       "tur": "Tebliğ",
@@ -39,6 +158,164 @@
         "unite": 5,
         "uniteAdi": "Mükellefin Ödevleri ve Vergi Denetimi"
       }
+    },
+    {
+      "id": "tahsilat-b21",
+      "tur": "Tebliğ",
+      "vergi": "Vergi Tahsilatı",
+      "baslik": "Vergi borcu 72 aya varan taksitle ödenebilecek",
+      "altSatir": "Son başvuru günü 5 Şubat 2027",
+      "kurum": "Hazine ve Maliye Bakanlığı",
+      "tarih": "2026-12-03",
+      "sayi": "Tahsilat Genel Tebliği, Seri: B, Sıra No: 21; RG 33449",
+      "yururluk": "2026-12-03",
+      "soru": "",
+      "cevap": "Vadesi 30 Kasım 2026’ya kadar gelmiş vergi dairesi borçları yıllık %18 faizle taksitlendirilir. KDV borcu 36, diğer borçlar duruma göre 48, 60 veya 72 taksitte ödenir.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Yararlanabilir",
+      "olur": [
+        "Vadesi 30 Kasım 2026’ya kadar gelen borcunu 3 Aralık 2026’ya kadar ödememiş olanlar",
+        "Borçtan sorumlu tutulan şirket ortakları, kanuni temsilciler, mirasçılar ve kefiller",
+        "Taksitlendirmesi süren ve kalan borcunu bu kapsama almak isteyenler",
+        "Belediyeler ile bağlı kuruluş ve şirketleri (KDV dâhil bütün borçları 72 taksit)"
+      ],
+      "olmazBaslik": "Kapsam dışında",
+      "olmaz": [
+        "Özel tüketim vergisi ile banka ve sigorta muameleleri vergisi borçları",
+        "2026 yılı vergisinden mahsup edilecek geçici vergi",
+        "Yapılandırma kanunlarına göre taksitlendirilmiş ve bozulmamış borçlar"
+      ],
+      "neden": "Genel tecil faizi yıllık %29’dur; bu başvuruda %18 uygulanır. Başvuru, vergi dairesine olan bütün borçlar için yapılmalıdır.",
+      "etkiler": [
+        [
+          "Ödeme planı",
+          "İlk taksit Şubat 2027’de ödenir."
+        ],
+        [
+          "Teminat",
+          "10 milyon TL’ye kadar borçta teminat istenmez; aşan kısmın yarısı kadar teminat alınır."
+        ],
+        [
+          "Borç yazısı",
+          "Borcun en az %10’u ödenince taksitli borç, borç durum belgesinde görünmez."
+        ]
+      ],
+      "dayanak": "6183 sayılı Kanun m. 48",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/442/teblig/11923"
+    },
+    {
+      "id": "cbk-12028",
+      "tur": "Duyuru",
+      "vergi": "Vergi Tahsilatı",
+      "baslik": "Gecikme zammı aylık %3,2, tecil faizi yıllık %29 oldu",
+      "altSatir": "27 Kasım 2026’dan itibaren",
+      "kurum": "Cumhurbaşkanlığı; Hazine ve Maliye Bakanlığı",
+      "tarih": "2026-11-27",
+      "sayi": "Karar Sayısı: 12028; Tahsilat Genel Tebliği, Seri: C, Sıra No: 10; RG 33443",
+      "yururluk": "2026-11-27",
+      "soru": "",
+      "cevap": "Süresinde ödenmeyen vergi borcunda gecikme zammı aylık %3,7’den %3,2’ye indi. Taksitlendirilen borçlarda uygulanan tecil faizi de yıllık %39’dan %29’a düştü.",
+      "kimlerBaslik": "Kimleri İlgilendirir?",
+      "olurBaslik": "Kapsamda",
+      "olur": [
+        "Vergi borcunu süresinde ödemeyen mükellefler",
+        "Vergi borcunu taksitlendiren veya taksitlendirecek olanlar",
+        "Borç hesabı yapan mali müşavirler ve ön muhasebe çalışanları"
+      ],
+      "olmazBaslik": "",
+      "olmaz": [],
+      "neden": "Eski oranla yapılan hesap borcu olduğundan yüksek gösterir. Ödeme ve taksit planlarında yeni oranlar kullanılmalıdır.",
+      "etkiler": [
+        [
+          "Tecil hesabı",
+          "27 Kasım 2026’dan önceki başvurularda, bu tarihe kadarki süreye eski oran uygulanır."
+        ],
+        [
+          "Taksit seçimi",
+          "Vadesi 30 Kasım 2026’ya kadar gelen borçlar için 5 Şubat 2027’ye kadar yapılan özel başvuruda faiz %18’dir."
+        ]
+      ],
+      "dayanak": "6183 sayılı Kanun m. 48 ve m. 51",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/442/cbk/469"
+    },
+    {
+      "id": "vuk-598",
+      "tur": "Tebliğ",
+      "vergi": "Vergi Usul",
+      "baslik": "Yazarkasadan e-Arşiv fatura düzenlenebilecek",
+      "altSatir": "1 Ocak 2027’de başlıyor",
+      "kurum": "Hazine ve Maliye Bakanlığı",
+      "tarih": "2026-11-24",
+      "sayi": "VUK Genel Tebliği, Sıra No: 598; RG 33440",
+      "yururluk": "2027-01-01",
+      "soru": "",
+      "cevap": "e-Arşiv uygulamasına dâhil olmayanlar faturalarını izinli yeni nesil yazarkasadan, taksi mali cihazından veya güvenli mobil ödeme sisteminden e-Arşiv olarak düzenleyebilecek.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Yararlanabilir",
+      "olur": [
+        "e-Arşiv uygulamasına dâhil olmayan mükellefler",
+        "e-Belge düzenlemesine izin verilen yeni nesil yazarkasa kullanan işletmeler",
+        "Yazarkasasından e-Serbest Meslek Makbuzu düzenleyen hekimler (cihaz iş yerindeyse ayrıca POS bulundurmaz)"
+      ],
+      "olmazBaslik": "Bu yolu kullanamaz",
+      "olmaz": [
+        "Yazarkasası e-Belge düzenlemeye izinli olmayan işletmeler"
+      ],
+      "neden": "2027’de küçük işletmelerin faturaları da e-Arşiv olacak. Yazarkasadan düzenleme, bu geçişte ek bir seçenek sunar.",
+      "etkiler": [
+        [
+          "Fatura",
+          "Yazarkasadan verilen fatura bilgi fişi uygulaması kalkar."
+        ],
+        [
+          "İmza",
+          "Belge, yazarkasanın mali sertifikasıyla imzalanır."
+        ],
+        [
+          "Arıza",
+          "Cihaz arızalanır veya çalınırsa, ispatlamak şartıyla kâğıt belge düzenlenebilir."
+        ]
+      ],
+      "dayanak": "VUK Genel Tebliği (Sıra No: 509 ve 593)",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/434/teblig/11920"
+    },
+    {
+      "id": "vuk-599",
+      "tur": "Tebliğ",
+      "vergi": "Vergi Usul",
+      "baslik": "Yeniden değerleme oranı %27,83",
+      "altSatir": "2027’deki birçok tutarı belirler",
+      "kurum": "Hazine ve Maliye Bakanlığı",
+      "tarih": "2026-11-24",
+      "sayi": "VUK Genel Tebliği, Sıra No: 599; RG 33440",
+      "yururluk": "",
+      "soru": "",
+      "cevap": "2026 yılı yeniden değerleme oranı %27,83 olarak belirlendi. Oran, 2027’de uygulanacak birçok vergi tutarının ve cezanın artışında esas alınır.",
+      "kimlerBaslik": "Kimleri İlgilendirir?",
+      "olurBaslik": "Kapsamda",
+      "olur": [
+        "Gelir ve kurumlar vergisi mükellefleri",
+        "2027 bütçesini hazırlayan işletmeler"
+      ],
+      "olmazBaslik": "",
+      "olmaz": [],
+      "neden": "Fatura düzenleme sınırı gibi tutarlar her yıl bu oranla güncellenir. Kesin tutar ayrıca ilan edilir; eski tutarı oranla çarpıp kullanmak hataya yol açabilir.",
+      "etkiler": [
+        [
+          "Belge düzeni",
+          "Yeni sınır, yıl sonunda yayımlanan tebliğle ilan edilir."
+        ],
+        [
+          "Geçici vergi",
+          "Oran, 2026’nın son geçici vergi dönemi için de geçerlidir."
+        ],
+        [
+          "Harç ve MTV",
+          "Cumhurbaşkanı farklı bir oran belirleyebilir."
+        ]
+      ],
+      "dayanak": "VUK mük. m. 298/B",
+      "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-3.htm"
     },
     {
       "id": "kvk-74",
@@ -169,6 +446,45 @@
       }
     },
     {
+      "id": "gib-39052",
+      "tur": "Özelge",
+      "vergi": "Kurumlar Vergisi ve KDV",
+      "baslik": "Genel kurul kararı yoksa ortağın zarar ödemesi kazanca eklenir",
+      "altSatir": "Karar varsa kurumlar vergisi doğmaz",
+      "kurum": "İstanbul Defterdarlığı",
+      "tarih": "2026-07-07",
+      "sayi": "62030549-125-894824",
+      "yururluk": "",
+      "soru": "Şirketin geçmiş yıl zararlarını ortaklar karşılarsa şirkete aktarılan tutar kurumlar vergisine ve KDV’ye tabi olur mu?",
+      "cevap": "Türk Ticaret Kanunu’na göre sermayenin tamamlanmasına karar verilirse tutar kazanca eklenmez, karar yoksa eklenir. Sermayeyi tamamlamak için yapılan ödeme KDV’ye tabi değildir.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Tutarı kazanca eklemez",
+      "olur": [
+        "Türk Ticaret Kanunu m. 376’ya göre sermayenin tamamlanmasına karar veren şirketler (zararın karşılıksız bıraktığı tutar kadar)"
+      ],
+      "olmazBaslik": "Tutarı kazanca ekler",
+      "olmaz": [
+        "Bu karar alınmadan zararı ortaklarınca karşılanan şirketler"
+      ],
+      "neden": "Ortaklar parayı aktarmadan önce karar alınmalıdır. Karar yoksa şirket, zararını kapatan para için kurumlar vergisi ödeyebilir.",
+      "etkiler": [
+        [
+          "Kurumlar vergisi",
+          "Sonuç, sermaye tamamlama kararının bulunup bulunmadığına bağlıdır."
+        ],
+        [
+          "Muhasebe",
+          "Ödemeler öz kaynaklarda sermaye tamamlama fonunda izlenir."
+        ],
+        [
+          "Ortaklar",
+          "Ödenen tutar geri alınamaz ve sermaye artırımına sayılmaz."
+        ]
+      ],
+      "dayanak": "KVK m. 6/3; TTK m. 376; KDVK m. 1/1, 20 ve 24/c",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/436/ozelge/39052"
+    },
+    {
       "id": "gib-39048",
       "tur": "Özelge",
       "vergi": "Kurumlar Vergisi",
@@ -211,6 +527,158 @@
         "unite": 10,
         "uniteAdi": "Kurumlar Vergisi"
       }
+    },
+    {
+      "id": "cbk-11257",
+      "tur": "Karar",
+      "vergi": "Gelir ve Kurumlar Vergisi",
+      "baslik": "Yurt dışına verilen hizmetin kazancında indirim %100 oldu",
+      "altSatir": "Kazancın tamamı Türkiye’ye getirilmeli",
+      "kurum": "Cumhurbaşkanlığı",
+      "tarih": "2026-04-30",
+      "sayi": "Karar Sayısı: 11257; RG 33239",
+      "yururluk": "2026-04-30",
+      "soru": "",
+      "cevap": "Yurt dışına verilen yazılım, tasarım ve mühendislik gibi hizmetlerin kazancında indirim %80’den %100’e çıktı. Oran, 1 Ocak 2026’dan itibaren başlayan dönemlerde uygulanır.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Şartları sağlarsa yararlanabilir",
+      "olur": [
+        "Yurt dışındaki müşteriye mimarlık, mühendislik, tasarım, yazılım, tıbbi raporlama, muhasebe kaydı, çağrı merkezi, ürün testi, sertifikasyon veya veri hizmeti verenler",
+        "İlgili bakanlığın izniyle Türkiye’de yerleşmemiş kişilere eğitim ve sağlık hizmeti veren işletmeler"
+      ],
+      "olmazBaslik": "Yararlanamaz",
+      "olmaz": [
+        "Kazancının tamamını beyanname verme süresinin sonuna kadar Türkiye’ye getirmeyenler",
+        "Hizmetinden Türkiye’de yararlanılanlar",
+        "Bu alanlarda yalnızca danışmanlık, asistanlık veya aracılık yapanlar"
+      ],
+      "neden": "Şartları sağlayan serbest çalışan veya şirket, bu kazancın tamamını matrahtan indirebilir. Kazancın bir kısmı bile getirilmezse indirim hakkı kaybolur.",
+      "etkiler": [
+        [
+          "Beyanname",
+          "2025 yılı kazancında oran %80, 2026 yılı kazancında %100’dür."
+        ],
+        [
+          "Fatura",
+          "Yurt dışındaki müşteri adına düzenlenir."
+        ]
+      ],
+      "dayanak": "GVK m. 89/1-13; KVK m. 10/1-ğ",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/433/cbk/424"
+    },
+    {
+      "id": "gib-39064",
+      "tur": "Özelge",
+      "vergi": "KDV",
+      "baslik": "Tezgâhta top dondurma satışında KDV %10",
+      "altSatir": "Masa ve ruhsat olmasa da oran değişmez",
+      "kurum": "İstanbul Defterdarlığı",
+      "tarih": "2026-04-16",
+      "sayi": "E-39044742-130[Özelge]-520506",
+      "yururluk": "",
+      "soru": "Belediyeye işgal harcı ödeyip kaldırımdaki tezgâhta, masa ve sandalye olmadan dondurma satan kişi hangi KDV oranını uygular?",
+      "cevap": "%10 uygular. Külah, helva veya kup içinde siparişe göre hazırlanan dondurma ile tezgâhtaki diğer gıda satışları yiyecek hizmeti gibi vergilendirilir.",
+      "kimlerBaslik": "Kimleri İlgilendirir?",
+      "olurBaslik": "%10 uygular",
+      "olur": [
+        "Dondurmayı tezgâhta siparişe göre hazırlayıp satanlar",
+        "Kafeterya, pastane, lokanta ve benzeri yiyecek hizmeti veren yerler"
+      ],
+      "olmazBaslik": "%10 uygulanmaz",
+      "olmaz": [
+        "Yiyecek hizmeti veren yerlerdeki alkollü içecekler (oran %20’dir)"
+      ],
+      "neden": "Birçok gıda maddesinin tesliminde oran %1’dir. Hazırlanıp sunulan dondurmada da %1 uygulanırsa KDV eksik hesaplanır.",
+      "etkiler": [
+        [
+          "KDV",
+          "Tezgâhtaki bütün gıda satışlarında %10 hesaplanır."
+        ],
+        [
+          "Yazarkasa",
+          "Dondurma satışının vergi oranı %10 olarak tanımlanır."
+        ]
+      ],
+      "dayanak": "2007/13033 sayılı Karar, (II) sayılı liste, 24. sıra; KDV Genel Uygulama Tebliği, bölüm III/B-2.4",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/436/ozelge/39064"
+    },
+    {
+      "id": "vuk-589",
+      "tur": "Tebliğ",
+      "vergi": "Vergi Usul",
+      "baslik": "İşletme defteri tutanlarda kâğıt fatura dönemi bitiyor",
+      "altSatir": "1 Ocak 2027’den sonra her fatura e-Arşiv",
+      "kurum": "Hazine ve Maliye Bakanlığı",
+      "tarih": "2025-12-31",
+      "sayi": "VUK Genel Tebliği, Sıra No: 589; RG 33124 (5. Mükerrer)",
+      "yururluk": "2025-12-31",
+      "soru": "",
+      "cevap": "Basit usule tabi olanlar ile işletme hesabına göre defter tutanlar, 1 Ocak 2027’den itibaren tutarı ne olursa olsun faturalarını e-Arşiv olarak düzenler.",
+      "kimlerBaslik": "Kimleri İlgilendirir?",
+      "olurBaslik": "Kapsamda",
+      "olur": [
+        "Ticari kazancı basit usulde belirlenen esnaf",
+        "İşletme hesabı esasına göre defter tutan mükellefler",
+        "Bu işletmelerin mali müşavirleri"
+      ],
+      "olmazBaslik": "Kural zaten uygulanıyor",
+      "olmaz": [
+        "Diğer mükellefler (1 Ocak 2026’dan beri)"
+      ],
+      "neden": "Bu işletmeler 3.000 TL’ye kadar olan faturaları 2026 sonuna kadar kâğıt düzenleyebiliyor. Yılbaşından sonra kâğıt fatura cezaya yol açabilir.",
+      "etkiler": [
+        [
+          "Fatura",
+          "Vergiler dâhil 3.000 TL sınırı 31 Aralık 2026’da sona erer."
+        ],
+        [
+          "Hazırlık",
+          "Faturanın hangi yoldan düzenleneceği yılbaşından önce belirlenmelidir."
+        ],
+        [
+          "İstisna",
+          "Tebliğde sayılan arıza gibi hâllerde kâğıt belge düzenlenebilir."
+        ]
+      ],
+      "dayanak": "VUK Genel Tebliği (Sıra No: 509), bölüm IV.2.4.3",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/434/teblig/11852"
+    },
+    {
+      "id": "gvk-sirkuler-100",
+      "tur": "Sirküler",
+      "vergi": "Gelir Vergisi",
+      "baslik": "Büyükşehirde birçok esnaf basit usulden yararlanamıyor",
+      "altSatir": "Nüfus verisine her ocakta yeniden bakılır",
+      "kurum": "Gelir İdaresi Başkanlığı",
+      "tarih": "2025-12-29",
+      "sayi": "GVK-100 / 2025-1",
+      "yururluk": "2026-01-01",
+      "soru": "",
+      "cevap": "Büyükşehirlerde nüfusu 30.000’i aşan ilçelerde alım satım, imalat, inşaat, araç tamiri, lokanta, eğlence yeri ve şehir içi yolcu taşıma işi yapanlar gerçek usulde vergilendirilir.",
+      "kimlerBaslik": "Kimler Yararlanabilir?",
+      "olurBaslik": "Genel şartları taşırsa basit usulde kalabilir",
+      "olur": [
+        "Nüfusu 30.000’i geçmeyen ilçelerdeki esnaf",
+        "Köyden veya beldeden mahalleye dönüşen, nüfusu 2.000’i geçmeyen yerlerdeki esnaf (şehir içi yolcu taşımacıları hariç)",
+        "İş yeri açmadan gezerek veya pazarda perakende satış yapanlar"
+      ],
+      "olmazBaslik": "Basit usulden yararlanamaz",
+      "olmaz": [
+        "Nüfusu 30.000’i aşan büyükşehir ilçelerinde sayılan işleri yapan diğer esnaf"
+      ],
+      "neden": "Vergi daireleri nüfusa her ocak ayında yeniden bakar. Sınırı aşan ilçedeki esnaf yıl başında gerçek usule geçirilir.",
+      "etkiler": [
+        [
+          "Mükellefiyet",
+          "Nüfus sınırın altına düşerse ve şartlar sağlanırsa ocak ayında başvurup basit usule dönülebilir."
+        ],
+        [
+          "Tebligat",
+          "Gerçek usule geçen esnafın elektronik tebligat adresi alması gerekir."
+        ]
+      ],
+      "dayanak": "GVK m. 46, 47, 48 ve 51; 10380 ve 10679 sayılı Cumhurbaşkanı Kararları",
+      "baglanti": "https://gib.gov.tr/mevzuat/kanun/433/sirkuler/1133"
     }
   ]
 }
