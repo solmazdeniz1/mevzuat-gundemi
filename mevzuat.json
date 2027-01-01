@@ -1,5 +1,5 @@
 {
-  "surum": 7,
+  "surum": 8,
   "kayitlar": [
     {
       "id": "vuk-589",
@@ -1104,7 +1104,7 @@
       "grup": "Belge ve Gider Sınırları",
       "ad": "Fatura düzenleme sınırı",
       "ne": "Vergi mükellefi olmayan alıcıya yapılan satış bu tutarı aşarsa fatura düzenlenir. Tutar aşılmasa da alıcı isterse fatura verilir.",
-      "dayanak": "VUK m. 232; 602 No.lu Tebliğ",
+      "dayanak": "VUK m. 232; 602 No.lu Tebliğ",
       "donemler": [
         {
           "deger": "12.000 TL",
@@ -1113,7 +1113,7 @@
           "etiket": "2026"
         },
         {
-          "deger": "15.000 TL",
+          "deger": "15.000 TL",
           "baslangic": "2027-01-01",
           "bitis": "2027-12-31",
           "etiket": "2027"
@@ -1125,7 +1125,7 @@
       "grup": "Belge ve Gider Sınırları",
       "ad": "Doğrudan gider yazma sınırı",
       "ne": "Bedeli bu tutarı aşmayan demirbaş, amortisman ayrılmadan gider yazılabilir.",
-      "dayanak": "VUK m. 313; 602 No.lu Tebliğ",
+      "dayanak": "VUK m. 313; 602 No.lu Tebliğ",
       "donemler": [
         {
           "deger": "12.000 TL",
@@ -1134,7 +1134,7 @@
           "etiket": "2026"
         },
         {
-          "deger": "15.000 TL",
+          "deger": "15.000 TL",
           "baslangic": "2027-01-01",
           "bitis": "2027-12-31",
           "etiket": "2027"
@@ -1146,7 +1146,7 @@
       "grup": "Belge ve Gider Sınırları",
       "ad": "Şüpheli alacak sınırı",
       "ne": "Bu tutarı aşmayan alacak, yazıyla birden fazla kez istenip ödenmemişse dava veya icra olmadan karşılık ayrılabilir.",
-      "dayanak": "VUK m. 323; 602 No.lu Tebliğ",
+      "dayanak": "VUK m. 323; 602 No.lu Tebliğ",
       "donemler": [
         {
           "deger": "25.000 TL",
@@ -1155,7 +1155,7 @@
           "etiket": "2026"
         },
         {
-          "deger": "31.000 TL",
+          "deger": "31.000 TL",
           "baslangic": "2027-01-01",
           "bitis": "2027-12-31",
           "etiket": "2027"
