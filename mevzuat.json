@@ -1,6 +1,47 @@
 {
-  "surum": 6,
+  "surum": 7,
   "kayitlar": [
+    {
+      "id": "vuk-589",
+      "tur": "Tebliğ",
+      "vergi": "Vergi Usul",
+      "baslik": "İşletme defterinde kâğıt fatura sınırı 2027’de 5.000 TL",
+      "altSatir": "Tam e-Arşiv zorunluluğu 2028’e ertelendi",
+      "kurum": "Hazine ve Maliye Bakanlığı",
+      "tarih": "2026-12-31",
+      "sayi": "VUK Genel Tebliği, Sıra No: 603; RG 33477 (5. Mükerrer)",
+      "yururluk": "2026-12-31",
+      "soru": "",
+      "cevap": "Basit usule tabi olanlar ile işletme hesabına göre defter tutanlar, 2027’de vergiler dâhil 5.000 TL’yi aşan faturalarını e-Arşiv olarak düzenler.",
+      "kimlerBaslik": "Kimleri İlgilendirir?",
+      "olurBaslik": "Kapsamda",
+      "olur": [
+        "Ticari kazancı basit usulde belirlenen esnaf",
+        "İşletme hesabı esasına göre defter tutan mükellefler",
+        "Bu işletmelerin mali müşavirleri"
+      ],
+      "olmazBaslik": "Kural zaten uygulanıyor",
+      "olmaz": [
+        "Diğer mükellefler (1 Ocak 2026’dan beri)"
+      ],
+      "neden": "Bu işletmelerin bütün faturaları 1 Ocak 2027’de e-Arşiv olacaktı; zorunluluk bir yıl ertelendi. Sınırı aşan kâğıt fatura cezaya yol açabilir.",
+      "etkiler": [
+        [
+          "Fatura",
+          "Vergiler dâhil 3.000 TL olan sınır, 2027 için 5.000 TL oldu."
+        ],
+        [
+          "Hazırlık",
+          "1 Ocak 2028’den itibaren tutarı ne olursa olsun her fatura e-Arşiv olur."
+        ],
+        [
+          "İstisna",
+          "Tebliğde sayılan arıza gibi hâllerde kâğıt belge düzenlenebilir."
+        ]
+      ],
+      "dayanak": "VUK Genel Tebliği (Sıra No: 509), bölüm IV.2.4.3",
+      "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-23.pdf"
+    },
     {
       "id": "asgari-ucret-2027",
       "tur": "Duyuru",
@@ -337,7 +378,7 @@
       "olmaz": [
         "Yazarkasası e-Belge düzenlemeye izinli olmayan işletmeler"
       ],
-      "neden": "2027’de küçük işletmelerin faturaları da e-Arşiv olacak. Yazarkasadan düzenleme, bu geçişte ek bir seçenek sunar.",
+      "neden": "2027’de küçük işletmelerin vergiler dâhil 5.000 TL’yi aşan faturaları e-Arşiv olacak. Yazarkasadan düzenleme, bu geçişte ek bir seçenek sunar.",
       "etkiler": [
         [
           "Fatura",
@@ -957,47 +998,6 @@
       "baglanti": "https://gib.gov.tr/mevzuat/kanun/436/ozelge/39035"
     },
     {
-      "id": "vuk-589",
-      "tur": "Tebliğ",
-      "vergi": "Vergi Usul",
-      "baslik": "İşletme defteri tutanlarda kâğıt fatura dönemi bitiyor",
-      "altSatir": "1 Ocak 2027’den sonra her fatura e-Arşiv",
-      "kurum": "Hazine ve Maliye Bakanlığı",
-      "tarih": "2025-12-31",
-      "sayi": "VUK Genel Tebliği, Sıra No: 589; RG 33124 (5. Mükerrer)",
-      "yururluk": "2025-12-31",
-      "soru": "",
-      "cevap": "Basit usule tabi olanlar ile işletme hesabına göre defter tutanlar, 1 Ocak 2027’den itibaren tutarı ne olursa olsun faturalarını e-Arşiv olarak düzenler.",
-      "kimlerBaslik": "Kimleri İlgilendirir?",
-      "olurBaslik": "Kapsamda",
-      "olur": [
-        "Ticari kazancı basit usulde belirlenen esnaf",
-        "İşletme hesabı esasına göre defter tutan mükellefler",
-        "Bu işletmelerin mali müşavirleri"
-      ],
-      "olmazBaslik": "Kural zaten uygulanıyor",
-      "olmaz": [
-        "Diğer mükellefler (1 Ocak 2026’dan beri)"
-      ],
-      "neden": "Bu işletmeler 3.000 TL’ye kadar olan faturaları 2026 sonuna kadar kâğıt düzenleyebiliyor. Yılbaşından sonra kâğıt fatura cezaya yol açabilir.",
-      "etkiler": [
-        [
-          "Fatura",
-          "Vergiler dâhil 3.000 TL sınırı 31 Aralık 2026’da sona erer."
-        ],
-        [
-          "Hazırlık",
-          "Faturanın hangi yoldan düzenleneceği yılbaşından önce belirlenmelidir."
-        ],
-        [
-          "İstisna",
-          "Tebliğde sayılan arıza gibi hâllerde kâğıt belge düzenlenebilir."
-        ]
-      ],
-      "dayanak": "VUK Genel Tebliği (Sıra No: 509), bölüm IV.2.4.3",
-      "baglanti": "https://gib.gov.tr/mevzuat/kanun/434/teblig/11852"
-    },
-    {
       "id": "gvk-sirkuler-100",
       "tur": "Sirküler",
       "vergi": "Gelir Vergisi",
@@ -1104,19 +1104,19 @@
       "grup": "Belge ve Gider Sınırları",
       "ad": "Fatura düzenleme sınırı",
       "ne": "Vergi mükellefi olmayan alıcıya yapılan satış bu tutarı aşarsa fatura düzenlenir. Tutar aşılmasa da alıcı isterse fatura verilir.",
-      "dayanak": "VUK m. 232; 588 No.lu Tebliğ",
+      "dayanak": "VUK m. 232; 602 No.lu Tebliğ",
       "donemler": [
-        {
-          "deger": "9.900 TL",
-          "baslangic": "2025-01-01",
-          "bitis": "2025-12-31",
-          "etiket": "2025"
-        },
         {
           "deger": "12.000 TL",
           "baslangic": "2026-01-01",
           "bitis": "2026-12-31",
           "etiket": "2026"
+        },
+        {
+          "deger": "15.000 TL",
+          "baslangic": "2027-01-01",
+          "bitis": "2027-12-31",
+          "etiket": "2027"
         }
       ]
     },
@@ -1125,19 +1125,19 @@
       "grup": "Belge ve Gider Sınırları",
       "ad": "Doğrudan gider yazma sınırı",
       "ne": "Bedeli bu tutarı aşmayan demirbaş, amortisman ayrılmadan gider yazılabilir.",
-      "dayanak": "VUK m. 313; 588 No.lu Tebliğ",
+      "dayanak": "VUK m. 313; 602 No.lu Tebliğ",
       "donemler": [
-        {
-          "deger": "9.900 TL",
-          "baslangic": "2025-01-01",
-          "bitis": "2025-12-31",
-          "etiket": "2025"
-        },
         {
           "deger": "12.000 TL",
           "baslangic": "2026-01-01",
           "bitis": "2026-12-31",
           "etiket": "2026"
+        },
+        {
+          "deger": "15.000 TL",
+          "baslangic": "2027-01-01",
+          "bitis": "2027-12-31",
+          "etiket": "2027"
         }
       ]
     },
@@ -1146,19 +1146,19 @@
       "grup": "Belge ve Gider Sınırları",
       "ad": "Şüpheli alacak sınırı",
       "ne": "Bu tutarı aşmayan alacak, yazıyla birden fazla kez istenip ödenmemişse dava veya icra olmadan karşılık ayrılabilir.",
-      "dayanak": "VUK m. 323; 588 No.lu Tebliğ",
+      "dayanak": "VUK m. 323; 602 No.lu Tebliğ",
       "donemler": [
-        {
-          "deger": "20.000 TL",
-          "baslangic": "2025-01-01",
-          "bitis": "2025-12-31",
-          "etiket": "2025"
-        },
         {
           "deger": "25.000 TL",
           "baslangic": "2026-01-01",
           "bitis": "2026-12-31",
           "etiket": "2026"
+        },
+        {
+          "deger": "31.000 TL",
+          "baslangic": "2027-01-01",
+          "bitis": "2027-12-31",
+          "etiket": "2027"
         }
       ]
     },
